@@ -16,6 +16,10 @@
 }
 .osce-page .site-header{position:relative;background:rgba(255,255,255,.82);border-color:var(--osce-line);backdrop-filter:blur(12px)}
 .osce-page .header-inner{max-width:1440px;margin:0 auto;padding:12px clamp(18px,4vw,56px);gap:34px}
+.osce-page .nav-links{gap:20px}
+.osce-page .nav-links a{font-size:.92rem;color:var(--ink-soft)}
+.osce-page .nav-links a[aria-current="page"]{color:var(--vital-dark);border-bottom-color:var(--vital)}
+.osce-page .auth-area{flex:none}
 .osce-page .logo{font-size:1.55rem;color:var(--osce-green-dark)}
 .osce-top-nav{display:flex;align-items:center;gap:26px;flex:1}
 .osce-top-nav a{font-size:.84rem;font-weight:500;color:#687b79;transition:color .18s ease}
@@ -246,6 +250,7 @@
 @media(max-width:640px){
   .osce-page .header-inner{min-height:56px;padding:9px 17px;gap:14px}
   .osce-page .logo{font-size:1.4rem}
+  .osce-page .auth-area{display:none}
   .osce-top-nav{gap:15px}
   .osce-top-nav a{font-size:.7rem}
   .osce-top-nav a:nth-child(2){display:none}

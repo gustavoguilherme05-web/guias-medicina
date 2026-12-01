@@ -14,7 +14,8 @@
      crossorigin="anonymous"></script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>PAD — Guias de estudo gratuitos para estudantes de medicina</title>
+<meta name="description" content="O Pega a Diretriz oferece guias médicos gratuitos, treino de prescrição e simulação OSCE para estudantes de medicina. Estude e pratique!">
+<title>Pega a Diretriz (PAD) | Guias e Treinos para Medicina</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="estilo.css">
@@ -27,29 +28,25 @@
     <button class="menu-toggle icon-btn" id="menuToggle" aria-label="Abrir menu">☰</button>
     <ul class="nav-links" id="navLinks">
       <li><a href="index.html">Início</a></li>
-      <li><a href="#feed">Guias</a></li>
+      <li><a href="guias.html">Guias</a></li>
       <li><a href="prescricao.html">Prescrição</a></li>
       <li><a href="osce.html">Simulação OSCE</a></li>
       <li><a href="assinatura.html">Assinatura</a></li>
       <li><a href="sobre.html">Sobre</a></li>
       <li><a href="contato.html">Contato</a></li>
     </ul>
-    <div class="search-box">
-      <span>🔍</span>
-      <input type="text" id="searchInput" placeholder="Buscar por tema, tag...">
-    </div>
     <button class="icon-btn" id="darkToggle" title="Alternar modo escuro" aria-label="Alternar modo escuro">🌙</button>
     <div class="auth-area" id="authArea"></div>
   </div>
 </header>
 
 <section class="hero">
-  <span class="hero-eyebrow">• feito por estudantes para estudantes!</span>
-  <h1>Estude, pratique e aprimore sua formação médica.</h1>
-  <p>Explore diretrizes em formato de guias práticos, treine prescrições e treine para seu OSCE.</p>
+  <span class="hero-eyebrow">• Feito por estudantes, para estudantes, com foco em aprendizado prático e fundamentado!</span>
+  <h1>Estude diretrizes, pratique medicina e aprimore sua formação médica.</h1>
+  <p>Explore diretrizes em formato de guias práticos, treino de prescrições e simulação de OSCE.</p>
   <div class="home-hero-actions">
     <a href="#ferramentas" class="btn btn-primary">Conhecer as ferramentas <span aria-hidden="true">↓</span></a>
-    <a href="#feed" class="home-hero-link">Explorar diretrizes <span aria-hidden="true">→</span></a>
+    <a href="guias.html" class="home-hero-link">Explorar diretrizes <span aria-hidden="true">→</span></a>
   </div>
 </section>
 
@@ -101,32 +98,6 @@
     </article>
   </div>
 </section>
-
-<div class="main-grid" id="feed">
-  <div>
-    <div class="feed-header">
-      <div>
-        <span class="home-section-eyebrow">REVISÃO RÁPIDA</span>
-        <h2>Diretrizes e guias médicos</h2>
-      </div>
-      <span class="home-guide-note">Conteúdo gratuito para seus estudos</span>
-    </div>
-    <div class="tag-filters" id="tagFilters"></div>
-    <svg class="ecg-divider" viewBox="0 0 300 22" preserveAspectRatio="none" aria-hidden="true">
-      <path d="M0 11 L60 11 L72 2 L84 20 L96 11 L300 11" />
-    </svg>
-    <ul class="feed-list" id="feedList"></ul>
-    <button class="load-more" id="loadMoreBtn">Ver todos os tópicos</button>
-  </div>
-
-  <aside>
-    <div class="aside-card">
-      <h4>Registre-se</h4>
-      <p>Tenha acesso a toda plataforma, acompanhe seu progresso e favorite guias!</p>
-      <a href="login.html?cadastro=1" class="btn btn-ghost" style="width:100%;text-align:center;">Criar conta</a>
-    </div>
-  </aside>
-</div>
 
 <footer class="site-footer" id="contato">
   <nav>
