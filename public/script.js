@@ -9,6 +9,21 @@ let TODOS_ARTIGOS = [];   // cache em memória depois do primeiro fetch
 let TAG_ATIVA = null;     // tag selecionada nos filtros, ou null = todas
 let ITENS_VISIVEIS = 3;   // paginação simples do "Ver todos os tópicos"
 
+function slugDoGuia(titulo, id){
+  if(id === 1) return 'tromboembolismo-pulmonar';
+  return titulo
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .replace(/\([^)]*\)/g, '')
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/^-|-$/g, '');
+}
+
+function urlDoGuia(artigo){
+  return `guias/${slugDoGuia(artigo.titulo, artigo.id)}.html`;
+}
+
 /* ---------- Utilidades de estado local ---------- */
 
 function getVistos(){
@@ -147,7 +162,7 @@ function renderizarFeed(artigos){
           <span class="duracao">&#x23F1; ${a.duracao}</span>
           <button class="fav-btn ${favoritos.includes(a.id) ? 'active' : ''}" data-id="${a.id}" type="button" title="Favoritar">&#x2665;</button>
         </div>
-        <a href="artigo.html?id=${a.id}" class="ler-btn">Ler tópico →</a>
+        <a href="${urlDoGuia(a)}" class="ler-btn">Ler tópico →</a>
       </div>
     `;
     lista.appendChild(li);
@@ -217,11 +232,13 @@ async function exibirArtigo(){
   try{
     const artigos = await carregarDados();
     const artigo = artigos.find(a => a.id === id);
-
     if(!artigo){
       container.innerHTML = '<p>Guia não encontrado. <a href="index.html">Voltar para a lista</a>.</p>';
       return;
     }
+
+    window.location.replace(urlDoGuia(artigo));
+    return;
 
     document.title = artigo.titulo + ' — Guia Med';
     document.getElementById('pageTitle').textContent = artigo.titulo + ' — Guia Med';

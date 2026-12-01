@@ -13,6 +13,33 @@
     <priority>0.9</priority>
   </url>
 
+  <url><loc>https://pegadiretriz.com.br/guias/tromboembolismo-pulmonar.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://pegadiretriz.com.br/guias/guia-rapido-de-sincope-na-emergencia.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://pegadiretriz.com.br/guias/insuficiencia-cardiaca-aguda.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://pegadiretriz.com.br/guias/insuficiencia-cardiaca-cronica.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://pegadiretriz.com.br/guias/sindrome-coronariana-aguda.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://pegadiretriz.com.br/guias/manejo-inicial-e-avancado-do-choque-circulatorio.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://pegadiretriz.com.br/guias/cardiomiopatia-hipertrofica.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://pegadiretriz.com.br/guias/cardiomiopatia-dilatada.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://pegadiretriz.com.br/guias/endocardite-infecciosa.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://pegadiretriz.com.br/guias/sindrome-da-angustia-respiratoria-aguda.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://pegadiretriz.com.br/guias/pneumonia-adquirida-na-comunidade.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://pegadiretriz.com.br/guias/pneumonia-associada-a-ventilacao-mecanica.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://pegadiretriz.com.br/guias/asma.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://pegadiretriz.com.br/guias/doenca-pulmonar-obstrutiva-cronica.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://pegadiretriz.com.br/guias/artrite-reumatoide.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://pegadiretriz.com.br/guias/doenca-de-behcet.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://pegadiretriz.com.br/guias/lupus-eritematoso-sistemico.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://pegadiretriz.com.br/guias/diabetes-mellitus-2.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://pegadiretriz.com.br/guias/dislipidemia.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://pegadiretriz.com.br/guias/cetoacidose-diabetica.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://pegadiretriz.com.br/guias/pseudo-obstrucao-colica.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://pegadiretriz.com.br/guias/tuberculose.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://pegadiretriz.com.br/guias/infeccao-do-trato-urinario.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://pegadiretriz.com.br/guias/delirium.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://pegadiretriz.com.br/guias/cefaleia.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://pegadiretriz.com.br/guias/guia-de-hipertensao-da-arteria-pulmonar.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+
   <url>
     <loc>https://pegadiretriz.com.br/prescricao.html</loc>
     <changefreq>monthly</changefreq>

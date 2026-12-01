@@ -94,8 +94,11 @@ async function inicializarForum(guideId){
   const message = document.getElementById('forumMessage');
   const charCount = document.getElementById('forumCharCount');
   const submitButton = document.getElementById('forumSubmit');
-  const destination = `artigo.html?id=${encodeURIComponent(guideId)}`;
-  loginLink.href = `login.html?redirect=${encodeURIComponent(destination)}`;
+  const destination = `${window.location.pathname}${window.location.search}${window.location.hash}`;
+  const loginUrl = window.location.pathname.includes('/guias/')
+    ? `../login.html?redirect=${encodeURIComponent(destination)}`
+    : `login.html?redirect=${encodeURIComponent(destination)}`;
+  loginLink.href = loginUrl;
   let sessionError = '';
 
   message.addEventListener('input', () => {

@@ -77,7 +77,7 @@
         <li class="perfil-item">
           <span>${a.titulo}</span>
           <span class="meta">
-            <a href="artigo.html?id=${a.id}">Ler novamente →</a>
+            <a href="guias/${a.id === 1 ? 'tromboembolismo-pulmonar' : slugDoGuia(a.titulo, a.id)}.html">Ler novamente →</a>
           </span>
         </li>`;
     }
