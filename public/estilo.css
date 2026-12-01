@@ -160,7 +160,7 @@ button{ font-family: inherit; cursor:pointer; }
 .home-section-eyebrow{display:block;color:var(--vital);font-family:var(--font-mono);font-size:.66rem;letter-spacing:.08em}
 .home-section-heading h2{margin:5px 0 0;font-family:var(--font-display);font-size:1.55rem;line-height:1.2}
 .home-section-heading>p{margin:0 0 2px;color:var(--ink-soft);font-size:.83rem}
-.home-tools-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.home-tools-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
 .home-tool-card{min-width:0;padding:21px 23px 18px;border:1px solid var(--line);border-radius:var(--radius);background:var(--surface);box-shadow:var(--shadow);transition:transform var(--ease),box-shadow var(--ease)}
 .home-tool-card:hover{transform:translateY(-2px);box-shadow:0 12px 30px rgba(15,42,59,.09)}
 .home-tool-topline{display:flex;align-items:center;justify-content:space-between}
@@ -178,6 +178,11 @@ button{ font-family: inherit; cursor:pointer; }
 .home-osce-avatar{width:34px;height:34px;flex:none;border-radius:10px;background:var(--amber-soft);color:var(--vital-dark);display:grid;place-items:center;font-size:.64rem;font-weight:700}
 .home-osce-timer{margin-left:auto;display:flex;align-items:center;gap:5px;color:#b74e43;font-family:var(--font-mono);font-size:.69rem}
 .home-osce-timer svg{width:15px;height:15px}
+.home-guides-preview{min-height:57px;margin:15px 0 13px;padding:5px 12px;border:1px solid var(--line);border-radius:8px;background:var(--bg);display:flex;flex-direction:column}
+.home-guides-preview a{min-width:0;display:flex;align-items:center;justify-content:space-between;gap:8px;padding:6px 0;border-bottom:1px solid var(--line)}
+.home-guides-preview a:last-child{border-bottom:0}
+.home-guides-preview span{overflow:hidden;color:var(--ink);font-size:.69rem;font-weight:600;text-overflow:ellipsis;white-space:nowrap}
+.home-guides-preview small{flex:none;color:var(--ink-soft);font-size:.58rem}
 .home-tool-link{display:inline-flex;align-items:center;gap:8px;color:var(--vital-dark);font-size:.78rem;font-weight:600}
 .home-tool-link span{transition:transform var(--ease)}
 .home-tool-link:hover span{transform:translateX(3px)}
@@ -459,6 +464,7 @@ body.dark{
 @media (max-width: 860px){
   .main-grid{ grid-template-columns: 1fr; }
   .t-grid{ grid-template-columns: 1fr; }
+  .home-tools-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
 @media (max-width: 620px){
   .home-discover{padding:0 16px 24px}
