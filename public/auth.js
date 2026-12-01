@@ -163,6 +163,7 @@ function formatarCpf(valor){
 
 function renderAuthArea(sessao = getSessaoAtiva()){
   const container = document.getElementById('authArea');
+  renderStudyProgressCard(sessao);
   if(!container) return;
   container.replaceChildren();
 
@@ -205,8 +206,30 @@ function renderAuthArea(sessao = getSessaoAtiva()){
   container.appendChild(chip);
 }
 
+function renderStudyProgressCard(sessao = getSessaoAtiva()){
+  const card = document.getElementById('studyProgressCard');
+  if(!card) return;
+
+  if(sessao){
+    card.innerHTML = `
+      <h4>Acesse seus favoritos</h4>
+      <p>Acompanhe seu progresso</p>
+      <a href="perfil.html" class="btn btn-primary" style="width:100%;text-align:center;">Veja seu progresso</a>
+    `;
+    return;
+  }
+
+  card.innerHTML = `
+    <h4>Registre-se</h4>
+    <p>Continue estudando</p>
+    <a href="login.html?cadastro=1" class="btn btn-ghost" style="width:100%;text-align:center;">Criar conta</a>
+  `;
+}
+
 document.addEventListener('DOMContentLoaded', () => {
-  renderAuthArea();
+  const sessaoInicial = getSessaoAtiva();
+  renderAuthArea(sessaoInicial);
+  renderStudyProgressCard(sessaoInicial);
   validarSessaoServidor().catch((error) => {
     console.error('Não foi possível validar a sessão:', error);
   });
