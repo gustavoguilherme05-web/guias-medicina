@@ -2,7 +2,7 @@
   {
     "id": 1,
     "data": "7 de Julho de 2026",
-    "tipo": "Guia Prático",
+    "tipo": "Cardiologia / Emergência",
     "titulo": "Tromboembolismo Pulmonar (TEP)",
     "subtitulo": "Destaque de Atualização: Estratificação de risco precoce e consolidação dos DOACs como primeira linha",
     "topicos": [
@@ -24,7 +24,7 @@
   {
     "id": 2,
     "data": "6 de Julho de 2026",
-    "tipo": "Guia Prático",
+    "tipo": "Cardiologia / Emergência",
     "titulo": "Guia Rápido de Síncope na Emergência",
     "subtitulo": "Abordagem diagnóstica, classificação etiológica e estratificação de risco",
     "topicos": [
@@ -46,7 +46,7 @@
   {
     "id": 3,
     "data": "5 de Julho de 2026",
-    "tipo": "Guia Prático",
+    "tipo": "Cardiologia / Emergência",
     "titulo": "Insuficiência Cardíaca Aguda (ICA)",
     "subtitulo": "Abordagem inicial, classificação de Stevenson e manejo terapêutico na emergência",
     "topicos": [
@@ -67,7 +67,7 @@
   {
     "id": 4,
     "data": "8 de Julho de 2026",
-    "tipo": "Guia Prático",
+    "tipo": "Cardiologia",
     "titulo": "Insuficiência Cardíaca Crônica (ICC)",
     "subtitulo": "Classificação evolutiva, fenótipos por FEVE e os 4 pilares do tratamento da ICFEr",
     "topicos": [
@@ -89,7 +89,7 @@
   {
     "id": 5,
     "data": "3 de Julho de 2026",
-    "tipo": "Guia Prático",
+    "tipo": "Cardiologia / Emergência",
     "titulo": "Síndrome Coronariana Aguda (SCA)",
     "subtitulo": "Abordagem integrada com foco em ECG, troponina ultrassensível e estratégia de reperfusão",
     "topicos": [
@@ -111,7 +111,7 @@
   {
     "id": 6,
     "data": "24 de Setembro de 2026",
-    "tipo": "Guia Prático",
+    "tipo": "Emergência",
     "titulo": "Manejo Inicial e Avançado do Choque Circulatório",
     "subtitulo": "Identificação precoce, diagnóstico etiológico, monitorização hemodinâmica e suporte terapêutico",
     "topicos": [
@@ -133,7 +133,7 @@
   {
     "id": 7,
     "data": "24 de Setembro de 2026",
-    "tipo": "Guia Prático",
+    "tipo": "Cardiologia",
     "titulo": "Cardiomiopatia Hipertrófica (CMH)",
     "subtitulo": "Diagnóstico, estratificação de risco para morte súbita cardíaca e manejo farmacológico",
     "topicos": [
@@ -155,7 +155,7 @@
   {
     "id": 8,
     "data": "24 de Setembro de 2026",
-    "tipo": "Guia Prático",
+    "tipo": "Cardiologia",
     "titulo": "Cardiomiopatia Dilatada (CMD)",
     "subtitulo": "Remodelamento ventricular, etiologia, diagnóstico e terapia quádrupla da ICFEr",
     "topicos": [
@@ -177,7 +177,7 @@
   {
     "id": 9,
     "data": "24 de Setembro de 2026",
-    "tipo": "Guia Prático",
+    "tipo": "Cardiologia",
     "titulo": "Endocardite Infecciosa (EI)",
     "subtitulo": "Diagnóstico, terapia antimicrobiana, indicações cirúrgicas e profilaxia em risco alto",
     "topicos": [
@@ -199,7 +199,7 @@
   {
     "id": 10,
     "data": "24 de Setembro de 2026",
-    "tipo": "Guia Prático",
+    "tipo": "Cardiologia",
     "titulo": "Síndrome da Angústia Respiratória Aguda (SARA)",
     "subtitulo": "Critérios diagnósticos, ventilação protetora e terapias adjuvantes na lesão pulmonar aguda",
     "topicos": [
@@ -221,7 +221,7 @@
   {
     "id": 11,
     "data": "24 de Setembro de 2026",
-    "tipo": "Guia Prático",
+    "tipo": "Penumologia",
     "titulo": "Pneumonia Adquirida na Comunidade (PAC)",
     "subtitulo": "Diagnóstico, estratificação de risco, tratamento empírico e duração da terapia",
     "topicos": [
@@ -243,7 +243,7 @@
   {
     "id": 12,
     "data": "24 de Setembro de 2026",
-    "tipo": "Guia Prático",
+    "tipo": "Penumologia",
     "titulo": "Pneumonia Associada à Ventilação Mecânica (PAV)",
     "subtitulo": "Diagnóstico, prevenção do bundle, perfil epidemiológico e tratamento direcionado em UTI",
     "topicos": [
@@ -265,7 +265,7 @@
   {
     "id": 13,
     "data": "24 de Setembro de 2026",
-    "tipo": "Guia Prático",
+    "tipo": "Penumologia",
     "titulo": "Asma",
     "subtitulo": "Avaliação, diagnóstico por espirometria, controle clínico e manejo da exacerbação aguda",
     "topicos": [
@@ -287,7 +287,7 @@
   {
     "id": 14,
     "data": "24 de Setembro de 2026",
-    "tipo": "Guia Prático",
+    "tipo": "Penumologia",
     "titulo": "Doença Pulmonar Obstrutiva Crônica (DPOC)",
     "subtitulo": "Diagnóstico espirométrico, classificação GOLD e tratamento da exacerbação e da manutenção",
     "topicos": [
@@ -309,7 +309,7 @@
   {
     "id": 15,
     "data": "24 de Setembro de 2026",
-    "tipo": "Guia Prático",
+    "tipo": "Reumatologia",
     "titulo": "Artrite Reumatoide",
     "subtitulo": "Diagnóstico precoce, critérios de classificação e manejo com Treat-to-Target",
     "topicos": [
@@ -331,7 +331,7 @@
   {
     "id": 16,
     "data": "24 de Setembro de 2026",
-    "tipo": "Guia Prático",
+    "tipo": "Reumatologia",
     "titulo": "Doença de Behçet",
     "subtitulo": "Vasculite multissistêmica com úlceras orais, ocular e vascular",
     "topicos": [
@@ -353,7 +353,7 @@
   {
     "id": 17,
     "data": "24 de Setembro de 2026",
-    "tipo": "Guia Prático",
+    "tipo": "Reumatologia",
     "titulo": "Lúpus Eritematoso Sistêmico (LES)",
     "subtitulo": "Diagnóstico multissistêmico, autoanticorpos e manejo com foco em segurança",
     "topicos": [
@@ -375,7 +375,7 @@
   {
     "id": 18,
     "data": "24 de Setembro de 2026",
-    "tipo": "Guia Prático",
+    "tipo": "Clínica Médica",
     "titulo": "Diabetes Mellitus 2",
     "subtitulo": "Rastreio, diagnóstico, metas terapêuticas e escolha de terapia por perfil clínico",
     "topicos": [
@@ -397,7 +397,7 @@
   {
     "id": 19,
     "data": "24 de Setembro de 2026",
-    "tipo": "Guia Prático",
+    "tipo": "Clínica Médica",
     "titulo": "Dislipidemia",
     "subtitulo": "Estratificação do risco cardiovascular e tratamento farmacológico prático",
     "topicos": [
@@ -419,7 +419,7 @@
   {
     "id": 20,
     "data": "24 de Setembro de 2026",
-    "tipo": "Guia Prático",
+    "tipo": "Emergência",
     "titulo": "Cetoacidose Diabética (CAD)",
     "subtitulo": "Emergência metabólica com hiperglicemia, acidose e cetonemia",
     "topicos": [
@@ -441,7 +441,7 @@
   {
     "id": 21,
     "data": "24 de Setembro de 2026",
-    "tipo": "Guia Prático",
+    "tipo": "Cirurgia",
     "titulo": "Pseudo-obstrução Cólica (Síndrome de Ogilvie)",
     "subtitulo": "Dilatação colônica aguda sem obstrução mecânica e manejo prático",
     "topicos": [
@@ -463,7 +463,7 @@
   {
     "id": 22,
     "data": "24 de Setembro de 2026",
-    "tipo": "Guia Prático",
+    "tipo": "Penumologia",
     "titulo": "Tuberculose",
     "subtitulo": "Transmissão, diagnóstico e tratamento das formas pulmonares e extrapulmonares",
     "topicos": [
@@ -485,7 +485,7 @@
   {
     "id": 23,
     "data": "24 de Setembro de 2026",
-    "tipo": "Guia Prático",
+    "tipo": "Infectologia",
     "titulo": "Infecção do Trato Urinário (ITU)",
     "subtitulo": "Cistite, pielonefrite, bacteriúria assintomática e tratamento empírico",
     "topicos": [
@@ -507,7 +507,7 @@
   {
     "id": 24,
     "data": "24 de Setembro de 2026",
-    "tipo": "Guia Prático",
+    "tipo": "Neurologia",
     "titulo": "Delirium",
     "subtitulo": "Avaliação clínica, causas precipitantes e manejo não farmacológico",
     "topicos": [
@@ -529,7 +529,7 @@
   {
     "id": 25,
     "data": "24 de Setembro de 2026",
-    "tipo": "Guia Prático",
+    "tipo": "Neurologia",
     "titulo": "Cefaleia",
     "subtitulo": "Triagem, diagnóstico diferencial das cefaleias primárias e manejo prático",
     "topicos": [
@@ -551,7 +551,7 @@
   {
     "id": 26,
     "data": "29 de Setembro de 2026",
-    "tipo": "Guia Prático",
+    "tipo": "Cardiologia",
     "titulo": "Guia de Hipertensão da Artéria Pulmonar",
     "subtitulo": "",
     "topicos": [],
