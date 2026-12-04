@@ -302,6 +302,24 @@ function configurarMenuMobile(){
   const toggle = document.getElementById('menuToggle');
   const nav = document.getElementById('navLinks');
   if(!toggle || !nav) return;
+  if(!nav.querySelector('[data-study-flow-link]')){
+    const item = document.createElement('li');
+    const link = document.createElement('a');
+    link.href = '/fluxo-estudo.html';
+    link.textContent = 'Fluxo de Estudo';
+    link.setAttribute('data-study-flow-link', '');
+    if(window.location.pathname.endsWith('/fluxo-estudo.html') ||
+       window.location.pathname.endsWith('/fluxo-estudo-tep.html')){
+      link.setAttribute('aria-current', 'page');
+    }
+    item.appendChild(link);
+    const osceLink = nav.querySelector('a[href$="osce.html"]');
+    if(osceLink?.parentElement){
+      osceLink.parentElement.after(item);
+    }else{
+      nav.appendChild(item);
+    }
+  }
   toggle.addEventListener('click', () => nav.classList.toggle('open'));
 }
 

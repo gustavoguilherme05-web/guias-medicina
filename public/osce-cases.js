@@ -109,5 +109,29 @@ window.OSCE_CASES = [
       { id: 'diagnosis', label: 'Após o Doppler, considerou erisipela do membro inferior direito como hipótese diagnóstica final' },
       { id: 'management', label: 'Propôs tratamento ambulatorial com antibioticoterapia adequada aos patógenos prováveis, considerando a alergia relatada, além de cuidados locais e orientações de retorno' }
     ]
+  },
+  {
+    id: 'tep-diagnostico-conduta',
+    station: 'ESTAÇÃO 06',
+    specialty: 'EMERGÊNCIA',
+    title: 'Tromboembolismo pulmonar — estratificação de risco e conduta inicial',
+    setting: 'Pronto-Socorro',
+    patientName: 'Dona Helena',
+    age: 67,
+    initials: 'DH',
+    summary: 'Paciente procura o pronto-socorro com dispneia de início súbito, dor torácica ventilatório-dependente e dor associada a edema unilateral de membro inferior.',
+    scenario: 'Você atende Dona Helena, 67 anos, no pronto-socorro. Ela relata falta de ar de início súbito há aproximadamente 24 horas, acompanhada de dor torácica ventilatório-dependente, além de dor e inchaço em uma das pernas. Investigue a história, avalie a estabilidade hemodinâmica, interprete os exames disponíveis e conduza a estratificação de risco e a conduta inicial.',
+    checklist: [
+      { id: 'communication', label: 'Cumprimentou e se apresentou com acolhimento, empatia e linguagem acessível' },
+      { id: 'initialAssessment', label: 'Realizou avaliação inicial sistematizada, verificando estabilidade hemodinâmica, sinais vitais e necessidade de suporte imediato' },
+      { id: 'history', label: 'Investigou características dos sintomas, fatores de risco para tromboembolismo venoso, antecedentes pessoais e contraindicações à anticoagulação' },
+      { id: 'dvt', label: 'Investigou sinais e sintomas de trombose venosa profunda, incluindo dor e edema unilateral de membro inferior' },
+      { id: 'diagnosis', label: 'Reconheceu o diagnóstico de TEP confirmado pela angiotomografia e interpretou corretamente os achados clínicos e laboratoriais' },
+      { id: 'riskStratification', label: 'Realizou estratificação de risco, reconhecendo escore clínico elevado, disfunção do ventrículo direito e troponina elevada, classificando o caso como categoria C3 pela classificação AHA/ACC de 2026' },
+      { id: 'hospitalization', label: 'Reconheceu a necessidade de internação hospitalar e monitorização, evitando classificar a paciente como candidata à alta precoce' },
+      { id: 'anticoagulation', label: 'Indicou anticoagulação terapêutica na ausência de contraindicações e reconheceu a preferência pela heparina de baixo peso molecular em relação à heparina não fracionada quando indicada anticoagulação parenteral inicial' },
+      { id: 'thrombolysis', label: 'Reconheceu que a trombólise sistêmica não deve ser realizada rotineiramente em paciente estável da categoria C3, reservando terapias avançadas para situações criteriosamente selecionadas ou deterioração clínica' },
+      { id: 'monitoring', label: 'Indicou monitorização clínica e hemodinâmica, reavaliação de sinais de deterioração e consideração de avaliação multidisciplinar quando disponível' }
+    ]
   }
 ];

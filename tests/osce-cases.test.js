@@ -123,3 +123,35 @@ test("the erysipelas station covers the nine assessment areas", () => {
     ]
   );
 });
+
+test("the pulmonary embolism station matches the requested clinical case and assessment areas", () => {
+  const pulmonaryEmbolismCase = cases.find((item) => item.id === "tep-diagnostico-conduta");
+
+  assert.ok(pulmonaryEmbolismCase);
+  assert.equal(pulmonaryEmbolismCase.station, "ESTAÇÃO 06");
+  assert.equal(pulmonaryEmbolismCase.specialty, "EMERGÊNCIA");
+  assert.equal(pulmonaryEmbolismCase.title, "Tromboembolismo pulmonar — estratificação de risco e conduta inicial");
+  assert.equal(pulmonaryEmbolismCase.setting, "Pronto-Socorro");
+  assert.equal(pulmonaryEmbolismCase.patientName, "Dona Helena");
+  assert.equal(pulmonaryEmbolismCase.age, 67);
+  assert.equal(pulmonaryEmbolismCase.initials, "DH");
+  assert.equal(
+    pulmonaryEmbolismCase.checklist.length,
+    10
+  );
+  assert.deepEqual(
+    Array.from(pulmonaryEmbolismCase.checklist, (criterion) => criterion.id),
+    [
+      "communication",
+      "initialAssessment",
+      "history",
+      "dvt",
+      "diagnosis",
+      "riskStratification",
+      "hospitalization",
+      "anticoagulation",
+      "thrombolysis",
+      "monitoring"
+    ]
+  );
+});

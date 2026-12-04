@@ -1,0 +1,241 @@
+.study-flow-shell{
+  width:min(1100px,100%);
+  min-height:calc(100vh - 190px);
+  margin:0 auto;
+  padding:54px 24px 72px;
+}
+.study-flow-content{width:100%}
+.study-flow-heading{max-width:760px;margin:0 auto 34px;text-align:center}
+.study-flow-eyebrow{
+  display:inline-block;
+  color:var(--vital-dark);
+  font-family:var(--font-mono);
+  font-size:.72rem;
+  letter-spacing:.08em;
+  text-transform:uppercase;
+}
+.study-flow-heading h1{
+  margin:10px 0 12px;
+  font-family:var(--font-display);
+  font-size:clamp(2.2rem,5vw,3.35rem);
+  line-height:1.08;
+}
+.study-flow-heading p{
+  max-width:680px;
+  margin:0 auto;
+  color:var(--ink-soft);
+  font-size:1.05rem;
+}
+.study-flow-topics{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),680px));
+  justify-content:center;
+  gap:18px;
+}
+.study-flow-topic-card{
+  display:flex;
+  flex-direction:column;
+  min-width:0;
+  padding:26px;
+  color:var(--ink);
+  background:var(--surface);
+  border:1px solid var(--line);
+  border-radius:16px;
+  box-shadow:0 3px 14px rgba(15,42,59,.045);
+}
+.study-flow-topic-meta{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:12px;
+  margin-bottom:15px;
+}
+.study-flow-specialty,.study-flow-availability{
+  display:inline-flex;
+  align-items:center;
+  min-height:28px;
+  padding:4px 10px;
+  border-radius:999px;
+  font-size:.76rem;
+  font-weight:600;
+}
+.study-flow-specialty{color:var(--vital-dark);background:#DCE5E3}
+.study-flow-availability{color:var(--vital-dark);background:rgba(31,122,103,.09)}
+.study-flow-topic-card h2{
+  margin:0 0 8px;
+  font-family:var(--font-display);
+  font-size:1.55rem;
+  line-height:1.2;
+}
+.study-flow-topic-card>p{margin:0;color:var(--ink-soft)}
+.study-flow-steps-status{
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:8px;
+  margin:22px 0;
+  padding:0;
+  list-style:none;
+}
+.study-flow-steps-status li{
+  padding:10px 8px;
+  text-align:center;
+  background:var(--bg);
+  border:1px solid var(--line);
+  border-radius:10px;
+}
+.study-flow-steps-status strong,.study-flow-steps-status span{display:block}
+.study-flow-steps-status strong{font-size:.82rem}
+.study-flow-steps-status span{margin-top:3px;color:var(--vital-dark);font-size:.72rem}
+.study-flow-topic-link{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:8px;
+  width:100%;
+  min-height:48px;
+  margin-top:auto;
+  padding:11px 18px;
+  color:#fff;
+  background:var(--vital);
+  border-radius:9px;
+  font-size:.9rem;
+  font-weight:700;
+  text-align:center;
+}
+.study-flow-topic-link:hover,.study-flow-action:hover{background:var(--vital-dark);color:#fff}
+.study-flow-topic-link.is-unavailable{
+  color:var(--ink-soft);
+  background:var(--bg);
+  border:1px solid var(--line);
+  cursor:not-allowed;
+}
+.study-flow-topic-link.is-unavailable:hover{color:var(--ink-soft);background:var(--bg)}
+.study-flow-back{
+  display:inline-flex;
+  align-items:center;
+  gap:7px;
+  margin-bottom:22px;
+  color:var(--vital-dark);
+  font-size:.9rem;
+  font-weight:600;
+}
+.study-flow-back:hover{text-decoration:underline;text-underline-offset:3px}
+.study-flow-topic-heading{
+  margin:0 auto 30px;
+  text-align:center;
+}
+.study-flow-topic-heading h1{
+  margin:8px 0 10px;
+  font-family:var(--font-display);
+  font-size:clamp(2rem,4vw,2.8rem);
+  line-height:1.12;
+}
+.study-flow-topic-heading p{max-width:680px;margin:0 auto;color:var(--ink-soft)}
+.study-flow-stage-grid{
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  align-items:stretch;
+  gap:16px;
+}
+.study-flow-stage{
+  display:flex;
+  flex-direction:column;
+  min-width:0;
+  padding:24px;
+  background:var(--surface);
+  border:1px solid var(--line);
+  border-radius:16px;
+  box-shadow:0 3px 14px rgba(15,42,59,.045);
+}
+.study-flow-stage-top{
+  display:flex;
+  align-items:center;
+  gap:13px;
+  margin-bottom:17px;
+}
+.study-flow-icon{
+  display:grid;
+  flex:none;
+  width:48px;
+  height:48px;
+  place-items:center;
+  color:var(--vital-dark);
+  background:#DCE5E3;
+  border-radius:13px;
+}
+.study-flow-icon svg{width:25px;height:25px}
+.study-flow-icon path,.study-flow-icon circle{
+  fill:none;
+  stroke:currentColor;
+  stroke-width:1.7;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+}
+.study-flow-stage-step{
+  color:var(--vital-dark);
+  font-family:var(--font-mono);
+  font-size:.66rem;
+  letter-spacing:.055em;
+  text-transform:uppercase;
+}
+.study-flow-stage h2{
+  margin:0 0 8px;
+  font-family:var(--font-display);
+  font-size:1.42rem;
+  line-height:1.2;
+}
+.study-flow-stage>p{margin:0 0 18px;color:var(--ink-soft);font-size:.91rem}
+.study-flow-stage-status{
+  margin-top:auto;
+  margin-bottom:12px;
+  color:var(--vital-dark);
+  font-size:.78rem;
+  font-weight:600;
+}
+.study-flow-action{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:8px;
+  width:100%;
+  min-height:48px;
+  padding:11px 16px;
+  color:#fff;
+  background:var(--vital);
+  border:0;
+  border-radius:9px;
+  font:600 .9rem var(--font-body);
+  text-align:center;
+}
+.study-flow-action.is-unavailable{
+  color:var(--ink-soft);
+  background:var(--bg);
+  border:1px solid var(--line);
+  cursor:not-allowed;
+}
+.study-flow-empty{
+  padding:24px;
+  color:var(--ink-soft);
+  background:var(--surface);
+  border:1px solid var(--line);
+  border-radius:12px;
+  text-align:center;
+}
+body.dark .study-flow-specialty,body.dark .study-flow-icon{background:rgba(63,179,156,.14)}
+
+@media(max-width:800px){
+  .study-flow-stage-grid{grid-template-columns:1fr}
+  .study-flow-stage{padding:22px}
+}
+@media(max-width:560px){
+  .study-flow-shell{padding:38px 16px 52px}
+  .study-flow-heading{margin-bottom:26px}
+  .study-flow-heading p{font-size:.96rem}
+  .study-flow-topic-card{padding:20px}
+  .study-flow-topic-meta{align-items:flex-start;flex-direction:column;gap:8px}
+  .study-flow-steps-status{gap:6px;margin:18px 0}
+  .study-flow-steps-status li{padding:9px 5px}
+  .study-flow-steps-status strong{font-size:.76rem}
+  .study-flow-steps-status span{font-size:.68rem}
+  .study-flow-stage{padding:20px}
+}

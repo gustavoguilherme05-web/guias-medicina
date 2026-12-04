@@ -40,7 +40,8 @@
     crp: false,
     liverLabs: false,
     paracentesis: false,
-    venousDoppler: false
+    venousDoppler: false,
+    ctpa: false
   };
 
   const vitalSignsByCase = {
@@ -71,6 +72,13 @@
       { label: 'Frequência respiratória', value: '14', unit: 'irpm' },
       { label: 'Saturação O₂', value: '99', unit: '% em ar ambiente' },
       { label: 'Temperatura', value: '37,0', unit: '°C' }
+    ],
+    'tep-diagnostico-conduta': [
+      { label: 'Pressão arterial', value: '116/74', unit: 'mmHg' },
+      { label: 'Frequência cardíaca', value: '112', unit: 'bpm' },
+      { label: 'Frequência respiratória', value: '26', unit: 'irpm' },
+      { label: 'Saturação O₂', value: '93', unit: '% em ar ambiente' },
+      { label: 'Temperatura', value: '36,7', unit: '°C' }
     ]
   };
 
@@ -130,6 +138,20 @@
       venousDoppler: {
         title: 'Doppler venoso do membro inferior direito',
         summary: 'Ausência de TVP. Espessamento e aumento da ecogenicidade do tecido celular subcutâneo, com aumento da vascularização ao Doppler colorido, predominando na região de maior alteração cutânea; achados compatíveis com processo inflamatório/infeccioso de partes moles. Sem coleções líquidas organizadas ou abscessos nas áreas avaliadas.'
+      }
+    },
+    'tep-diagnostico-conduta': {
+      physicalExam: {
+        title: 'Exame físico',
+        summary: 'Consciente e orientada, sem hipotensão ou sinais clínicos evidentes de choque. Edema unilateral de membro inferior, com dor à palpação da panturrilha.'
+      },
+      troponin: {
+        title: 'Troponina cardíaca',
+        summary: 'Acima do limite de referência.'
+      },
+      ctpa: {
+        title: 'Angiotomografia de artérias pulmonares',
+        summary: 'Defeitos de enchimento compatíveis com tromboembolismo pulmonar bilateral. Relação ventrículo direito/ventrículo esquerdo aumentada, de aproximadamente 1,1, sugerindo disfunção/dilatação do ventrículo direito.'
       }
     },
     'icc-aguda-perfil-b': {
@@ -339,6 +361,7 @@
     const requestsEcg = /\becg\b|eletrocardiograma/.test(normalized);
     const requestsXray = /raio.?x|radiografia|rx de torax/.test(normalized);
     const requestsTroponin = /troponina/.test(normalized);
+    const requestsCtpa = /angiotomografia|angio.?tc|ctpa/.test(normalized);
     const requestsGasometry = /gasometria|gasometria arterial/.test(normalized);
     const requestsHemogram = /hemograma/.test(normalized);
     const requestsCrp = /\bpcr\b|proteina c reativa/.test(normalized);
@@ -375,6 +398,8 @@
       if (requestsParacentesis && !findings.paracentesis) showExam('paracentesis');
     } else if (activeCase.id === 'erisipela-mid') {
       if (requestsVenousDoppler && !findings.venousDoppler) showExam('venousDoppler');
+    } else if (activeCase.id === 'tep-diagnostico-conduta') {
+      if (requestsCtpa && !findings.ctpa) showExam('ctpa');
     } else if (requestsLabs && !findings.labs) {
       showExam('labs');
     }

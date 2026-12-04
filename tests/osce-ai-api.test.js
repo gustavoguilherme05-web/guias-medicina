@@ -2,7 +2,7 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import { onRequestPost } from "../functions/api/osce-ai.js";
 
-function createContext() {
+function createContext(caseId = "icc-cronica-otimizacao") {
   const token = "a".repeat(64);
   const env = {
     API_KEY: "test-api-key",
@@ -40,7 +40,7 @@ function createContext() {
     },
     body: JSON.stringify({
       mode: "debrief",
-      caseId: "icc-cronica-otimizacao",
+      caseId,
       messages: [
         { role: "assistant", content: "Olá." },
         { role: "user", content: "O que aconteceu?" },
@@ -51,6 +51,30 @@ function createContext() {
 
   return { request, env };
 }
+
+test("OSCE accepts the pulmonary embolism case and uses its 2026 risk-stratification rubric", async () => {
+  const originalFetch = globalThis.fetch;
+  const { request, env } = createContext("tep-diagnostico-conduta");
+  let systemPrompt;
+
+  globalThis.fetch = async (_url, options) => {
+    systemPrompt = JSON.parse(options.body).messages[0].content;
+    return new Response(JSON.stringify({
+      choices: [{ message: { content: '{"finalScore":0}' } }]
+    }), { headers: { "Content-Type": "application/json" } });
+  };
+
+  try {
+    const response = await onRequestPost({ request, env });
+
+    assert.equal(response.status, 200);
+    assert.match(systemPrompt, /categoria C3 AHA\/ACC 2026/);
+    assert.match(systemPrompt, /heparina de baixo peso molecular/);
+    assert.match(systemPrompt, /"riskStratification"/);
+  } finally {
+    globalThis.fetch = originalFetch;
+  }
+});
 
 test("OSCE debrief retries after transient provider failure even if response cleanup fails", async () => {
   const originalFetch = globalThis.fetch;
