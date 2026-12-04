@@ -51,3 +51,12 @@ test("the homepage lists the study flow with the other PAD tools", () => {
   assert.match(homepage, /href="fluxo-estudo\.html" class="home-tool-link"/);
   assert.match(styles, /\.home-tools-grid\{display:grid;grid-template-columns:repeat\(2,minmax\(0,1fr\)\)/);
 });
+
+test("the TEP study-flow topic card uses the supplied background image", () => {
+  const renderer = readFileSync(new URL("../public/fluxo-estudo.js", import.meta.url), "utf8");
+  const styles = readFileSync(new URL("../public/fluxo-estudo.css", import.meta.url), "utf8");
+
+  assert.match(renderer, /study-flow-topic-card study-flow-topic-card-tep/);
+  assert.match(styles, /\.study-flow-topic-card-tep\{[^}]*url\("Imagens\/tep-fluxo-background\.jpg"\)/s);
+  assert.match(styles, /\.study-flow-shell\[data-study-view="topic"\]\{[^}]*url\("Imagens\/tep-fluxo-background\.jpg"\)/s);
+});

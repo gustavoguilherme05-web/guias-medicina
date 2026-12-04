@@ -116,7 +116,9 @@
 
     pathways.forEach((pathway) => {
       const card = document.createElement('article');
-      card.className = 'study-flow-topic-card';
+      card.className = pathway.id === 'tep'
+        ? 'study-flow-topic-card study-flow-topic-card-tep'
+        : 'study-flow-topic-card';
 
       const meta = document.createElement('div');
       meta.className = 'study-flow-topic-meta';
