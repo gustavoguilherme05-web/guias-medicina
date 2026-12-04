@@ -24,7 +24,7 @@ window.OSCE_CASES = [
     id: 'icc-aguda-perfil-b',
     station: 'ESTAÇÃO 02',
     specialty: 'CARDIOLOGIA · EMERGÊNCIA',
-    title: 'Insuficiência cardíaca aguda descompensada — Perfil B',
+    title: 'Insuficiência cardíaca aguda descompensada',
     setting: 'Sala de emergência / Pronto-Socorro',
     patientName: 'Sr. Antônio',
     age: 70,
