@@ -34,17 +34,17 @@ function criarIndiceDoGuia() {
     const id = criarSlugAncorado(heading.textContent, usados);
     heading.id = id;
 
-    const texto = heading.textContent.trim();
-    const correspondencia = texto.match(/^(\d+(?:\.\d+)*)\.\s*(.+)$/);
-    let titulo = correspondencia
-      ? correspondencia[2]
-      : texto.replace(/^\d+(?:\.\d+)*\.\s*/, '');
+    let titulo = heading.textContent.trim().replace(/^\d+(?:\.\d+)*\.\s*/, '');
+    if (heading.tagName === 'H3') {
+      const texto = heading.textContent.trim();
+      const correspondencia = texto.match(/^\d+(?:\.\d+)*\.\s*(.+)$/);
+      if (correspondencia) titulo = correspondencia[1];
+    }
     titulo = titulo.replace(/\s*→\s*$/, '');
 
     const item = document.createElement('li');
     const link = document.createElement('a');
     link.href = `#${id}`;
-    if (correspondencia) link.dataset.numero = correspondencia[1];
     link.innerHTML = `<span aria-hidden="true">→</span>`;
     link.insertAdjacentText('afterbegin', titulo);
     item.appendChild(link);
