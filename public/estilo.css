@@ -380,6 +380,21 @@ button{ font-family: inherit; cursor:pointer; }
   border:0;
   border-radius:0;
 }
+.guia-imagem{
+  margin:24px 0;
+}
+.guia-imagem img{
+  display:block;
+  width:100%;
+  height:auto;
+  border-radius:10px;
+}
+.guia-imagem figcaption{
+  margin-top:8px;
+  color:var(--ink-soft);
+  text-align:center;
+  font-size:.82rem;
+}
 .guia-com-indice{
   max-width:1180px;
   display:grid;
@@ -412,6 +427,7 @@ button{ font-family: inherit; cursor:pointer; }
 .guia-indice li{counter-increment:guia-topico}
 .guia-indice a{display:flex;justify-content:space-between;gap:8px;padding:9px 0;border-bottom:1px solid var(--line);font-size:.78rem;line-height:1.45;color:var(--ink-soft)}
 .guia-indice a::before{content:counter(guia-topico) "." " ";flex:none;color:var(--ink)}
+.guia-indice a[data-numero]::before{content:attr(data-numero) ". "}
 .guia-indice a span{margin-left:auto;color:var(--vital)}
 .guia-indice a:hover{color:var(--vital-dark)}
 .guia-com-indice>.forum-section{grid-column:2;grid-row:3}
