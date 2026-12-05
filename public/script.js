@@ -309,7 +309,8 @@ function configurarMenuMobile(){
     link.textContent = 'Fluxo de Estudo';
     link.setAttribute('data-study-flow-link', '');
     if(window.location.pathname.endsWith('/fluxo-estudo.html') ||
-       window.location.pathname.endsWith('/fluxo-estudo-tep.html')){
+       window.location.pathname.endsWith('/fluxo-estudo-tep.html') ||
+       window.location.pathname.endsWith('/fluxo-estudo-sincope.html')){
       link.setAttribute('aria-current', 'page');
     }
     item.appendChild(link);

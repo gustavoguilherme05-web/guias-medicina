@@ -76,6 +76,32 @@ test("OSCE accepts the pulmonary embolism case and uses its 2026 risk-stratifica
   }
 });
 
+test("OSCE accepts the syncope case and evaluates Mobitz II management safely", async () => {
+  const originalFetch = globalThis.fetch;
+  const { request, env } = createContext("sincope");
+  let systemPrompt;
+
+  globalThis.fetch = async (_url, options) => {
+    systemPrompt = JSON.parse(options.body).messages[0].content;
+    return new Response(JSON.stringify({
+      choices: [{ message: { content: '{"finalScore":0}' } }]
+    }), { headers: { "Content-Type": "application/json" } });
+  };
+
+  try {
+    const response = await onRequestPost({ request, env });
+
+    assert.equal(response.status, 200);
+    assert.match(systemPrompt, /Mobitz II adquirido/);
+    assert.match(systemPrompt, /independentemente de sintomas/);
+    assert.match(systemPrompt, /"riskStratification"/);
+    assert.match(systemPrompt, /"safety"/);
+    assert.match(systemPrompt, /não invente choque/i);
+  } finally {
+    globalThis.fetch = originalFetch;
+  }
+});
+
 test("OSCE debrief retries after transient provider failure even if response cleanup fails", async () => {
   const originalFetch = globalThis.fetch;
   const { request, env } = createContext();

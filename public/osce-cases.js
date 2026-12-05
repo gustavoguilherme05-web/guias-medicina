@@ -133,5 +133,31 @@ window.OSCE_CASES = [
       { id: 'thrombolysis', label: 'Reconheceu que a trombólise sistêmica não deve ser realizada rotineiramente em paciente estável da categoria C3, reservando terapias avançadas para situações criteriosamente selecionadas ou deterioração clínica' },
       { id: 'monitoring', label: 'Indicou monitorização clínica e hemodinâmica, reavaliação de sinais de deterioração e consideração de avaliação multidisciplinar quando disponível' }
     ]
+  },
+  {
+    id: 'sincope',
+    station: 'ESTAÇÃO 07',
+    specialty: 'EMERGÊNCIA',
+    title: 'Síncope',
+    setting: 'Pronto-Socorro',
+    patientName: 'Sr. Carlos',
+    age: 72,
+    initials: 'SC',
+    summary: 'Homem de 72 anos com perda súbita e breve da consciência enquanto estava sentado, sem pródromos, com recuperação espontânea e rápida. Apresenta bradicardia importante, sem instabilidade hemodinâmica atual.',
+    scenario: 'Você está no pronto-socorro e atende o Sr. Carlos, 72 anos, trazido pela família após episódio súbito de perda da consciência. A esposa relata que ele estava sentado quando perdeu a consciência e caiu lateralmente na cadeira. O episódio durou cerca de 20 segundos, com recuperação espontânea e rápida, sem confusão mental prolongada ou sintomas premonitórios. Avalie o paciente, investigue o episódio, interprete os exames solicitados e defina o manejo e o destino adequados.',
+    checklist: [
+      { id: 'communication', label: 'Cumprimentou o paciente, apresentou-se e conduziu a avaliação com comunicação clara, acolhimento e linguagem acessível' },
+      { id: 'initialAssessment', label: 'Realizou avaliação inicial com ABC, nível de consciência, sinais vitais, perfusão periférica e identificação de sinais de instabilidade hemodinâmica' },
+      { id: 'eventHistory', label: 'Investigou detalhadamente o episódio, incluindo posição no momento da perda de consciência, circunstâncias, duração, presença ou ausência de pródromos e recuperação após o evento' },
+      { id: 'associatedSymptoms', label: 'Investigou sintomas associados, como palpitações, dor torácica, dispneia, sudorese, náuseas e sintomas neurológicos, além de colher informações com a testemunha do episódio' },
+      { id: 'riskFactors', label: 'Investigou antecedentes cardiovasculares, episódios prévios de síncope, história familiar de morte súbita e uso de medicamentos que possam causar bradicardia ou distúrbios de condução' },
+      { id: 'physicalExam', label: 'Realizou exame físico direcionado, incluindo avaliação cardiovascular, neurológica, perfusão periférica e pesquisa de sinais de cardiopatia estrutural ou outras causas potencialmente graves' },
+      { id: 'ecg', label: 'Solicitou e interpretou corretamente o ECG de 12 derivações, reconhecendo bloqueio AV de 2º grau Mobitz II' },
+      { id: 'riskStratification', label: 'Reconheceu os critérios de alto risco: episódio sem pródromos, em repouso, associado a bradicardia importante e ECG com distúrbio de condução. Classificou o quadro como provável síncope cardíaca arrítmica' },
+      { id: 'monitoring', label: 'Indicou monitorização cardíaca contínua, acesso venoso e disponibilidade de estimulação cardíaca temporária caso ocorra deterioração clínica' },
+      { id: 'investigation', label: 'Propôs investigação direcionada de causas reversíveis do bloqueio, incluindo revisão medicamentosa e avaliação de distúrbios eletrolíticos e isquemia quando houver suspeita clínica. Considerou ecocardiograma para avaliação de cardiopatia estrutural quando indicado' },
+      { id: 'management', label: 'Indicou internação em ambiente monitorizado e avaliação urgente pela Cardiologia/Eletrofisiologia. Reconheceu a necessidade de avaliação para implante de marca-passo definitivo após investigação e exclusão de causas reversíveis do bloqueio Mobitz II' },
+      { id: 'safety', label: 'Não indicou alta hospitalar, observação domiciliar ou investigação exclusivamente ambulatorial diante do achado de alto risco. Reconheceu que, se houver bradicardia com comprometimento hemodinâmico, é necessário iniciar abordagem de bradicardia sintomática e considerar estimulação cardíaca temporária conforme resposta clínica' }
+    ]
   }
 ];

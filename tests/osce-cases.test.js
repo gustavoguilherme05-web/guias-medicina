@@ -155,3 +155,35 @@ test("the pulmonary embolism station matches the requested clinical case and ass
     ]
   );
 });
+
+test("the syncope station matches the requested high-risk presentation and checklist", () => {
+  const syncopeCase = cases.find((item) => item.id === "sincope");
+
+  assert.ok(syncopeCase);
+  assert.equal(syncopeCase.station, "ESTAÇÃO 07");
+  assert.equal(syncopeCase.specialty, "EMERGÊNCIA");
+  assert.equal(syncopeCase.title, "Síncope");
+  assert.equal(syncopeCase.setting, "Pronto-Socorro");
+  assert.equal(syncopeCase.patientName, "Sr. Carlos");
+  assert.equal(syncopeCase.age, 72);
+  assert.equal(syncopeCase.initials, "SC");
+  assert.match(syncopeCase.summary, /sem instabilidade hemodinâmica atual/);
+  assert.equal(syncopeCase.checklist.length, 12);
+  assert.deepEqual(
+    Array.from(syncopeCase.checklist, (criterion) => criterion.id),
+    [
+      "communication",
+      "initialAssessment",
+      "eventHistory",
+      "associatedSymptoms",
+      "riskFactors",
+      "physicalExam",
+      "ecg",
+      "riskStratification",
+      "monitoring",
+      "investigation",
+      "management",
+      "safety"
+    ]
+  );
+});

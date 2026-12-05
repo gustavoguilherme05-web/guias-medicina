@@ -79,6 +79,13 @@
       { label: 'Frequência respiratória', value: '26', unit: 'irpm' },
       { label: 'Saturação O₂', value: '93', unit: '% em ar ambiente' },
       { label: 'Temperatura', value: '36,7', unit: '°C' }
+    ],
+    sincope: [
+      { label: 'Pressão arterial', value: '112/68', unit: 'mmHg' },
+      { label: 'Frequência cardíaca', value: '38', unit: 'bpm' },
+      { label: 'Frequência respiratória', value: '16', unit: 'irpm' },
+      { label: 'Saturação O₂', value: '97', unit: '% em ar ambiente' },
+      { label: 'Glicemia capilar', value: '104', unit: 'mg/dL' }
     ]
   };
 
@@ -152,6 +159,31 @@
       ctpa: {
         title: 'Angiotomografia de artérias pulmonares',
         summary: 'Defeitos de enchimento compatíveis com tromboembolismo pulmonar bilateral. Relação ventrículo direito/ventrículo esquerdo aumentada, de aproximadamente 1,1, sugerindo disfunção/dilatação do ventrículo direito.'
+      }
+    },
+    sincope: {
+      physicalExam: {
+        title: 'Exame físico',
+        summary: 'Paciente consciente e orientado, com perfusão periférica preservada e sem sinais atuais de choque ou instabilidade hemodinâmica. Não há outros achados de exame físico especificados nesta estação.'
+      },
+      ecg: {
+        title: 'Eletrocardiograma de 12 derivações',
+        summary: 'Ritmo sinusal, ondas P regulares e intervalo PR constante nos batimentos conduzidos, com ondas P intermitentemente não conduzidas e sem prolongamento progressivo do PR antes do bloqueio. Frequência ventricular aproximada de 38 bpm e QRS alargado, com duração aproximada de 140 ms. Achados compatíveis com bloqueio atrioventricular de 2º grau Mobitz II.'
+      },
+      labs: {
+        title: 'Eletrólitos e função renal',
+        available: false,
+        summary: 'Resultados não fornecidos nesta estação. Solicite e interprete exames direcionados conforme a suspeita clínica.'
+      },
+      troponin: {
+        title: 'Troponina cardíaca',
+        available: false,
+        summary: 'Resultado não fornecido nesta estação. Considere a dosagem quando houver suspeita clínica de isquemia miocárdica.'
+      },
+      echo: {
+        title: 'Ecocardiograma transtorácico',
+        available: false,
+        summary: 'Resultado não fornecido nesta estação. Considere o exame quando houver indicação para avaliar cardiopatia estrutural.'
       }
     },
     'icc-aguda-perfil-b': {

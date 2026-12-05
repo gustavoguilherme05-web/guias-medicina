@@ -47,6 +47,27 @@
           href: 'prescricao.html?caso=tep-tromboembolismo-pulmonar'
         }
       }
+    },
+    {
+      id: 'sincope',
+      name: 'Síncope',
+      specialty: 'Emergência',
+      description: 'Integre o estudo da síncope à avaliação de risco, ao reconhecimento de causas cardíacas e à tomada de decisão na emergência.',
+      page: 'fluxo-estudo-sincope.html',
+      resources: {
+        study: {
+          available: true,
+          href: 'guias/guia-rapido-de-sincope-na-emergencia.html'
+        },
+        practice: {
+          available: true,
+          href: 'osce.html?caso=sincope'
+        },
+        prescribe: {
+          available: true,
+          href: 'prescricao.html?caso=sincope'
+        }
+      }
     }
   ];
 
@@ -118,7 +139,9 @@
       const card = document.createElement('article');
       card.className = pathway.id === 'tep'
         ? 'study-flow-topic-card study-flow-topic-card-tep'
-        : 'study-flow-topic-card';
+        : pathway.id === 'sincope'
+          ? 'study-flow-topic-card study-flow-topic-card-sincope'
+          : 'study-flow-topic-card';
 
       const meta = document.createElement('div');
       meta.className = 'study-flow-topic-meta';

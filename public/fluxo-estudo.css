@@ -13,6 +13,12 @@
   background-repeat:no-repeat;
   background-size:cover;
 }
+.study-flow-shell[data-study-view="topic"][data-study-topic="sincope"]{
+  background-image:linear-gradient(rgba(243,246,245,.78),rgba(243,246,245,.78)),url("Imagens/sincope-bav2.png");
+  background-position:center;
+  background-repeat:no-repeat;
+  background-size:cover;
+}
 .study-flow-content{width:100%}
 .study-flow-heading{max-width:760px;margin:0 auto 34px;text-align:center}
 .study-flow-eyebrow{
@@ -54,6 +60,12 @@
 }
 .study-flow-topic-card-tep{
   background-image:linear-gradient(rgba(243,246,245,.78),rgba(243,246,245,.78)),url("Imagens/tep-fluxo-background.jpg");
+  background-position:center;
+  background-repeat:no-repeat;
+  background-size:cover;
+}
+.study-flow-topic-card-sincope{
+  background-image:linear-gradient(rgba(243,246,245,.78),rgba(243,246,245,.78)),url("Imagens/sincope-bav2.png");
   background-position:center;
   background-repeat:no-repeat;
   background-size:cover;
@@ -242,6 +254,12 @@ body.dark .study-flow-topic-card-tep{
 }
 body.dark .study-flow-shell[data-study-view="topic"]{
   background-image:linear-gradient(rgba(14,27,34,.78),rgba(14,27,34,.78)),url("Imagens/tep-fluxo-background.jpg");
+}
+body.dark .study-flow-topic-card-sincope{
+  background-image:linear-gradient(rgba(20,39,49,.86),rgba(20,39,49,.86)),url("Imagens/sincope-bav2.png");
+}
+body.dark .study-flow-shell[data-study-view="topic"][data-study-topic="sincope"]{
+  background-image:linear-gradient(rgba(14,27,34,.78),rgba(14,27,34,.78)),url("Imagens/sincope-bav2.png");
 }
 
 @media(max-width:800px){
