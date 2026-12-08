@@ -392,6 +392,10 @@ button{ font-family: inherit; cursor:pointer; }
   height:auto;
   border-radius:10px;
 }
+.guia-imagem-ecocardiograma img{
+  max-width:211px;
+  margin:0 auto;
+}
 .guia-imagem figcaption{
   margin-top:8px;
   color:var(--ink-soft);

@@ -68,6 +68,27 @@
           href: 'prescricao.html?caso=sincope'
         }
       }
+    },
+    {
+      id: 'ica',
+      name: 'Insuficiência Cardíaca Aguda (ICA)',
+      specialty: 'Cardiologia · Emergência',
+      description: 'Estude a abordagem da insuficiência cardíaca aguda, classifique congestão e perfusão e pratique o atendimento de emergência no OSCE.',
+      page: 'fluxo-estudo-ica.html',
+      resources: {
+        study: {
+          available: true,
+          href: 'guias/insuficiencia-cardiaca-aguda.html'
+        },
+        practice: {
+          available: true,
+          href: 'osce.html?caso=icc-aguda-perfil-b'
+        },
+        prescribe: {
+          available: true,
+          href: 'prescricao.html?caso=insuficiencia-cardiaca-aguda'
+        }
+      }
     }
   ];
 
@@ -141,7 +162,9 @@
         ? 'study-flow-topic-card study-flow-topic-card-tep'
         : pathway.id === 'sincope'
           ? 'study-flow-topic-card study-flow-topic-card-sincope'
-          : 'study-flow-topic-card';
+          : pathway.id === 'ica'
+            ? 'study-flow-topic-card study-flow-topic-card-ica'
+            : 'study-flow-topic-card';
 
       const meta = document.createElement('div');
       meta.className = 'study-flow-topic-meta';

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Estude insuficiência cardíaca aguda, pratique o caso correspondente no OSCE e treine a prescrição.">
+  <meta name="theme-color" content="#f4f7f6">
+  <title>Fluxo de Estudo: Insuficiência Cardíaca Aguda | Pega a Diretriz</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@600;700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="estilo.css">
+  <link rel="stylesheet" href="fluxo-estudo.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="logo" aria-label="PAD — página inicial">PAD</a>
+      <button class="menu-toggle icon-btn" id="menuToggle" aria-label="Abrir menu">☰</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Início</a></li>
+        <li><a href="guias.html">Guias</a></li>
+        <li><a href="prescricao.html">Prescrição</a></li>
+        <li><a href="osce.html">Simulação OSCE</a></li>
+        <li><a href="fluxo-estudo.html" data-study-flow-link aria-current="page">Fluxo de Estudo</a></li>
+        <li><a href="assinatura.html">Assinatura</a></li>
+        <li><a href="sobre.html">Sobre</a></li>
+        <li><a href="contato.html">Contato</a></li>
+      </ul>
+      <button class="icon-btn" id="darkToggle" title="Alternar modo escuro" aria-label="Alternar modo escuro">🌙</button>
+      <div class="auth-area" id="authArea"></div>
+    </div>
+  </header>
+
+  <main class="study-flow-shell" data-study-view="topic" data-study-topic="ica">
+    <div class="study-flow-content" id="studyFlowContent"></div>
+  </main>
+
+  <footer class="site-footer">
+    <nav aria-label="Navegação do rodapé">
+      <a href="sobre.html">Sobre</a>
+      <a href="privacidade.html">Política de Privacidade</a>
+      <a href="cancelamento.html">Cancelamento e Reembolso</a>
+      <a href="contato.html">Contato</a>
+    </nav>
+    <span class="copyright">© 2026 PAD. Todos os direitos reservados.</span>
+  </footer>
+
+  <script src="auth.js"></script>
+  <script src="script.js"></script>
+  <script src="fluxo-estudo.js"></script>
+</body>
+</html>
